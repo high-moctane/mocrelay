@@ -6,7 +6,7 @@ require (
 	github.com/blevesearch/bleve/v2 v2.6.4
 	github.com/btcsuite/btcd/btcec/v2 v2.5.1
 	github.com/cockroachdb/pebble v1.1.5
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/prometheus/client_golang v1.25.0
 	github.com/stretchr/testify v1.12.1
 )
